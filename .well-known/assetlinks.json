@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.snaptiks.zeng",
+      "sha256_cert_fingerprints": [
+        "59:33:5A:C6:D3:C0:62:08:4F:A6:D0:C3:AF:CB:20:4B:2B:15:CB:45:B5:34:53:68:BE:1C:62:39:21:02:42:8C",
+        "02:5F:B3:A5:6D:F7:70:38:53:FE:CC:EF:D0:1A:E8:3B:BF:91:24:16:E9:4E:F9:FC:E1:CF:03:1A:BC:26:15:7F",
+        "5F:DF:FA:3C:C9:0E:31:E2:FC:D4:77:50:AD:CE:55:FC:DF:A0:53:0C:B9:16:CB:94:95:69:38:BF:34:D5:E5:1C"
+      ]
+    }
+  }
+]

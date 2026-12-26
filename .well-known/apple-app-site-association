@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BYRP3Y99XM.com.snaptiks.zeng"],
+        "components": [
+          { "/": "/e/*", "comment": "The button in a ZenG email" },
+          { "/": "/fun/*", "comment": "One-tap fun links" }
+        ]
+      }
+    ]
+  }
+}
